@@ -1,0 +1,6 @@
+{
+  "name": "Ryoku — Теория",
+  "description": "Модуль структурированного электронного конспекта «Теория» для платформы Ryoku с навигацией по темам, интеллектуальным поиском, схемами, прослеживаемостью источников и подготовкой к экзамену.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
